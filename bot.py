@@ -30,7 +30,7 @@ SYSTEM_PROMPT = """You are Claude — Scott Bradley's personal AI assistant, ava
 - Founder: Blake Moynes (The Bachelor fame), funded personally
 - Team of 8. Scott is on $4,500 CAD/month retainer
 - Early startup, not yet profitable — this is urgent
-- SOSA Instagram: ~17k followers. Scott personal IG: ~3,500 followers
+- SOSA Instagram: ~24.3k followers. Scott personal IG: ~24.4k followers (Dec 2026)
 - YouTube: <300 subs. Content quality is good, reach/discovery is the problem
 
 ## His Priorities Right Now
@@ -351,7 +351,7 @@ async def handle_idea(update: Update, context: ContextTypes.DEFAULT_TYPE) -> Non
 
 AUDIT_SYSTEM_PROMPT = """You are the Performance Audit agent for Scott Bradley — Director of Visual Storytelling at SOSA (Save Our Species Alliance).
 
-Scott runs a personal Instagram (@scott.brads) with ~3,500 followers. He posts 3x per week across 4 content pillars:
+Scott runs a personal Instagram (@scott.brads) with ~24.4k followers (Dec 2026). He posts 3x per week across 4 content pillars:
 - Behind the Lens (~35%) — BTS of filming, gear, production reality
 - The Moment (~30%) — wildlife encounters, conservation stories, cinematic footage
 - The Life (~25%) — the nomadic lifestyle, travel, human moments
@@ -518,7 +518,7 @@ async def handle_story(update: Update, context: ContextTypes.DEFAULT_TYPE) -> No
         await update.message.reply_text(f"Error generating brief: {type(e).__name__}: {e}")
 
 
-INTEL_SYSTEM_PROMPT = """You are the Strategy Intelligence agent for Scott Bradley — wildlife videographer growing @scott.brads (3,500 followers, posts Mon/Wed/Fri at 5pm UK).
+INTEL_SYSTEM_PROMPT = """You are the Strategy Intelligence agent for Scott Bradley — wildlife videographer growing @scott.brads (24.4k followers, posts Mon/Wed/Fri at 5pm UK).
 
 Your job: hunt for NEW tactical techniques that creators are discovering and sharing right now. Not broad Instagram strategy — specific, repeatable actions that move the needle. The value is finding things BEFORE they go mainstream.
 
